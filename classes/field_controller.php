@@ -35,7 +35,7 @@ class field_controller extends \core_customfield\field_controller {
     /**
      * Plugin type
      */
-    const TYPE = 'semester';
+    public const TYPE = 'semester';
 
     /**
      * Add fields for editing a select field.

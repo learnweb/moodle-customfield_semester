@@ -33,6 +33,7 @@ $string['internaltermrepresentationst0wt1'] = 'Repräsentiere das Sommersemester
 $string['internaltermrepresentationst1wt2'] = 'Repräsentiere das Sommersemester als Semester 1 und das Wintersemester als Semester 2';
 $string['internaltermrepresentationwarning'] = '<strong>Warnung:</strong> Eine Änderung dieser Einstellung bewirkt <em>nicht</em> dass existierende Feldwerte in existierenden Kursen aktualisiert werden. Bitte ändern Sie diese Einstellung ausschließlich wenn Sie dies wirklich benötigen und Sie sich bewusst sind dass Sie danach die Feldwerte existierender Kurse neu befüllen müssen.';
 $string['pluginname'] = 'Semesterfeld';
+$string['privacy:metadata'] = 'Das Plugin „Semester“ speichert keine personenbezogenen Daten; es verwendet die im Moodle-Core definierten Tabellen.';
 $string['semesterindependent'] = 'Semesterunabhängig';
 $string['showmonthsintofuture'] = 'Ein Semester ist auswählbar, wenn es in weniger als X Monaten beginnt.';
 $string['specificsettings'] = 'Einstellungen für das Semesterfeld';
