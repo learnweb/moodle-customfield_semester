@@ -1,7 +1,7 @@
 CHANGELOG
 =========
 
-v5.3-r1 (2027-12-18)
+v5.3-r1 (2026-12-18)
 ------------------
 * Moodle 5.3 compatible version
 * Applied coding-standard fixes
