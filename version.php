@@ -27,7 +27,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'customfield_semester';
-$plugin->version   = 2026120200;     // The current plugin version (Date: YYYYMMDDXX).
+$plugin->version   = 2026121800;     // The current plugin version (Date: YYYYMMDDXX).
 $plugin->requires  = 2024100712;     // Requires Moodle 4.5.12 or later.
 $plugin->release = 'v5.3-r1';
 $plugin->supported = [502, 503]; // Moodle 5.2 - 5.3.
